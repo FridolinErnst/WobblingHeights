@@ -1,0 +1,38 @@
+# ========== Unity generated folders ==========
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+UserSettings/
+
+# Addressables / builds
+/ServerData/
+
+# ========== Visual Studio / VS Code ==========
+.vs/
+.vscode/
+*.csproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+
+# ========== OS ==========
+.DS_Store
+Thumbs.db
+
+# ========== Unity crash / cache ==========
+sysinfo.txt
+*.log
+
+# ========== JetBrains Rider ==========
+.idea/
+
+# ========== Builds ==========
+*.apk
+*.aab
+*.unitypackage
+*.app
